@@ -19,7 +19,7 @@
       "path": "https://supremo.dopt.gov.in"
     }
   ],
-  "version": "2026-11-23",
+  "version": "2026-12-09",
   "resources": [
     {
       "name": "officers",
@@ -31,7 +31,7 @@
           {
             "name": "officer_key",
             "type": "string",
-            "description": "Unique key for the officer: o plus DoPT's officer number, or identity number and date of birth where DoPT's number is not known"
+            "description": "Unique key for the officer: o plus DoPT's officer number, or identity number and date of birth where DoPT's number is not known, or batch, name and date of birth where neither is printed"
           },
           {
             "name": "officer_id",

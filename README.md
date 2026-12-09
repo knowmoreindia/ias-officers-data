@@ -62,14 +62,14 @@ Every table joins on `officer_key`. It stays the same for an officer across year
 
 ## How to cite
 
-Know More India, *IAS officers*, version 2026-11-23, https://github.com/knowmoreindia/ias-officers-data. Licensed CC BY 4.0.
+Know More India, *IAS officers*, version 2026-12-09, https://github.com/knowmoreindia/ias-officers-data. Licensed CC BY 4.0.
 
 ```bibtex
 @misc{knowmoreindia_ias_officers_data,
   author = {{Know More India}},
   title = {IAS officers},
   year = {2026},
-  version = {2026-11-23},
+  version = {2026-12-09},
   howpublished = {\url{https://github.com/knowmoreindia/ias-officers-data}}
 }
 ```

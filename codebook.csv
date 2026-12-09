@@ -1,5 +1,5 @@
 file,column,type,description
-data/officers.csv,officer_key,string,"Unique key for the officer: o plus DoPT's officer number, or identity number and date of birth where DoPT's number is not known"
+data/officers.csv,officer_key,string,"Unique key for the officer: o plus DoPT's officer number, or identity number and date of birth where DoPT's number is not known, or batch, name and date of birth where neither is printed"
 data/officers.csv,officer_id,"string,null",DoPT's officer number
 data/officers.csv,identity_number,"string,null",Latest identity number
 data/officers.csv,name,"string,null",Name
